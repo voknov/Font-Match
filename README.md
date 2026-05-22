@@ -4,6 +4,19 @@ VOKNOV Font Match trains a small metric-learning model that embeds rendered font
 
 This project is maintained by VOKNOV, the technology brand of Hangzhou Xueyizhiyong Technology Co., Ltd. (杭州学以致用科技有限责任公司). Learn more at [www.pictech.cc](https://www.pictech.cc).
 
+## Why VFM
+
+Many real design and localization workflows need to preserve typography even when the source and target languages do not share the same font files or glyph coverage.
+
+For example, in image translation, a source image may contain Chinese text set in a Songti-style font. If the text is translated into German, the original Chinese font cannot render the German result, and a literal font replacement often changes the visual tone of the design. VOKNOV Font Match addresses this by learning a style embedding for rendered glyphs. A Chinese source font and candidate Latin fonts can be compared in the same vector space, making it possible to retrieve the German-capable font whose visual style is closest to the original Songti-like source.
+
+This makes VFM useful for:
+
+- cross-language font matching for image translation and design localization,
+- choosing fallback fonts when the original font lacks target-language glyphs,
+- building searchable font galleries from local or licensed font collections,
+- comparing typography styles across scripts, font families, and rendered text samples.
+
 The current open-source path focuses on `font_net`:
 
 - generate a font manifest,
@@ -17,6 +30,8 @@ The current open-source path focuses on `font_net`:
 data/
   fonts/demo/                 Demo open-source font families for smoke tests
   gb2312.txt                  Character pool for Chinese glyph sampling
+docs/assets/
+  demo_inference_result.jpg   Example gallery-matching visualization
 src/font_net/
   generate_font_manifest.py   Scan fonts and write a manifest
   train.py                    Train FontNet embeddings
@@ -56,6 +71,12 @@ The script uses a small subset of the bundled demo fonts, trains a tiny model, b
 ```
 
 This is a functionality test, not a quality benchmark.
+
+## Demo Output
+
+The example below shows gallery-based font matching. Each row starts with an input glyph image and then displays the top retrieved candidates from the gallery, including similarity scores. In a cross-language workflow, this same mechanism can be used to retrieve a target-language font whose rendered style is closest to the source font.
+
+![VOKNOV Font Match demo inference result](docs/assets/demo_inference_result.jpg)
 
 ## Step-by-Step Usage
 
