@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+Pillow>=10.0
+fonttools>=4.0
+matplotlib>=3.7
+numpy>=1.23
+tqdm>=4.65
+tensorboardX>=2.6
