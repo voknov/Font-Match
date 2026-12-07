@@ -2,7 +2,7 @@
 
 VOKNOV Font Match trains a small metric-learning model that embeds rendered font glyphs into a shared vector space. It can be used to compare font styles across glyphs, build a searchable font gallery, and match query text images against that gallery.
 
-This project is maintained by VOKNOV, the technology brand of Hangzhou Xueyizhiyong Technology Co., Ltd. (杭州学以致用科技有限责任公司). Learn more at [www.pictech.cc](https://www.pictech.cc).
+This project is maintained by VOKNOV, the technology brand of Hangzhou Xueyizhiyong Technology Co., Ltd. (杭州学以致用科技有限责任公司). Learn more at 妙言小智 [www.pictech.cc](https://www.pictech.cc).
 
 ## Why VFM
 
@@ -152,7 +152,7 @@ See `DATA_LICENSE.md` before redistributing fonts or training with third-party a
 
 - Technology brand: VOKNOV
 - Company: Hangzhou Xueyizhiyong Technology Co., Ltd. (杭州学以致用科技有限责任公司)
-- Website: [www.pictech.cc](https://www.pictech.cc)
+- 妙言小智 Website: [www.pictech.cc](https://www.pictech.cc)
 
 ## License
 
